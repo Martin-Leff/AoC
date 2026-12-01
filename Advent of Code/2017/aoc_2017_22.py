@@ -2,7 +2,6 @@ import requests
 import numpy as np
 from collections import Counter
 
-
 url = 'https://raw.githubusercontent.com/Martin-Leff/AoC/refs/heads/main/Advent%20of%20Code/2017/Inputs/aoc_2017_22_input.txt'
 resp = requests.get(url)
 input_text = resp.text
