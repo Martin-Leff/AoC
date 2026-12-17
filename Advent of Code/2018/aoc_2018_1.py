@@ -39,6 +39,5 @@ while unfound:
     if i >= len(input_text):
         i = 0
 
-    # print(len(frequency_list), i)
 
 print('Part 2 Answer:', final_frequency)
