@@ -12,7 +12,6 @@ instructions = []
 for line in input_text:
 
     test = line.split(' ')
-    print(test)
 
     start_coord = line.split(' ')[2]
 
