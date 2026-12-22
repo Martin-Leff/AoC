@@ -13,6 +13,8 @@ for line in input_text:
 
     test = line.split(' ')
 
+    print(test)
+
     start_coord = line.split(' ')[2]
 
     x = int(start_coord.split(',')[0])
